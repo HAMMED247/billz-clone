@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <title>Billz</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            /* background-image: url(/image/back.svg); */
+            /* background-repeat: no-repeat; */
+            background-position: cover;
+            width: 100%;
+        }
+        .first{
+            background-image: url(/image/back.svg);
+            background-size: cover;
+            height: 100vh;
+            width: 100%;
+            position: relative;
+        }
+        .topbar{
+            display: flex;
+            justify-content: space-between;
+            /* background-color: aqua; */
+            width: 100%;
+            padding: 1em 0 1em 0;
+        }
+        h1{
+            color: white;
+            font-size: 40px;
+            margin-left: 1.5em;
+        }
+        .links a{
+            text-decoration: none;
+            padding: 1.5em;
+            color: white;
+
+        }
+        .links{
+            margin-top: 1em;
+        }
+        .download{
+            margin-right: 2em;
+        }
+        .download img{
+            width: 130%;
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+            width: 40%;
+            padding: 2em;
+            margin-left: 5em;
+            /* text-align: center; */
+            margin-top: 2em;
+            /* background-color:aquamarine; */
+        }
+        .main .fast img{
+            width: 50%;
+            margin-left: 2em;
+        }
+        h2{
+            font-size: 50px;
+            color: white;
+            margin-top: 0.5em;
+            margin-left: 0.5em;
+        }
+        h3{
+            font-size: 50px;
+            color: white;
+            margin-left: 0.5em;
+        }
+        .billz{
+            display: flex;
+            flex-direction: column;
+            width: 70%;
+            margin-top: 2em;
+            margin-left: 1.5em;
+            color: white;
+        }
+        .class1 , .class2{
+            margin-top: 1em;
+            margin-left: 1em;
+        }
+        .button{
+            display: flex;
+            gap: 1.5em;
+            margin-top: 2em;
+            margin-left: 1.5em;
+        }
+         .sec{
+            position: absolute;
+            top: 80px;
+            left: 60%;
+            z-index: 1;
+            }
+            .sec img{
+                width: 500px;
+            }
+        .second{
+            /* height: 100vh; */
+            /* width: 100%; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .image-section .image{
+            position: relative;
+            /* height: 500px; */
+            justify-content: center;
+            /* width: 800px; */
+            /* background-color: aqua; */
+        }
+        .image{
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            /* gap: 2em; */
+        }
+        button{
+            width: 50px;
+            border: 2px solid rgba(255, 166, 0, 0.336);
+            background-color: #953611ec;
+            border-radius: 2em;
+            color: rgba(255, 166, 0, 0.459);
+        }
+        .third{
+    
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; 
+            background-color: #fc6b02;
+        }
+        .third h2{
+            font-size: 30px;
+            text-align: center;
+            color: white;
+        }
+        h6{
+            width: 30%;
+            font-size: 20px;
+            text-align: center;
+            margin-top: 1em;
+            color: white;
+        }
+        .forth{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2em;
+            /* margin-top: 2em; */
+            margin-bottom: 2em;
+        }
+        .fifth{
+            display: flex;
+            /* flex-direction: column; */
+            padding: 3em;
+            gap: 2em;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2em;
+            background-color: #fc6b02;;
+        }
+        .asked{
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            color: white;
+            
+            /* padding: 2em; */
+            /* margin-top: 2em; */
+        }
+        .asked h2{
+            margin-bottom: 1em;
+            width: 50%;
+            font-size: 30px;
+        }
+        .asked h5{
+            padding-left: 1em;
+            width: 53%;
+        }
+        .offer{
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            color: white;
+            gap: 1.5em;
+        }
+        .you{
+            font-size: 25px;
+            font-weight: 700;
+        }
+        .yous{
+            font-size: 25px;
+            cursor: pointer;
+        }
+        .offer h4{
+            font-size: 12px;
+            /* margin-top: none; */
+            width: 70%;
+        }
+        .sixth{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2em;
+        }
+        .con button{
+            width: 50px;
+            margin-bottom: 3em;
+            border: 2px solid rgba(255, 166, 0, 0.336);
+            background-color: #953611ec;
+            border-radius: 2em;
+            color: rgba(255, 166, 0, 0.459);
+        }
+        .data{
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid gray;
+            align-items: center;
+            padding: 2em;
+            margin-left: 4em;
+            margin-right: 4em;
+            
+            color: white;
+        }
+        .php{
+            margin-left: 0.5em;
+            font-size: 40px;
+            font-weight: 700;
+            
+        }
+        .date{
+            background-color: #fc6b02;
+            height: 50vh;
+        }
+        .cheap h1{
+            font-size: 40px;
+        }
+        
+        .cheap h4{
+            font-size: 10px;
+            width: 39%;
+            margin-top: 1em;
+            margin-left: 2.5em;
+            margin-bottom: 1em;
+        }
+        .data .links a{
+            text-decoration: none;
+            /* padding: 1em; */
+            
+            color: white;
+        }
+        .link a{
+            margin: 1em;
+            display: grid;
+            
+        }
+        .icon{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1em 4em 1em 4em;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- topbar -->
+     <div class="first">
+    <div class="topbar">
+        <h1>billz.</h1>
+        <div class="links">
+            <a href="#">service</a>
+            <a href="#">how it works</a>
+            <a href="#">features</a>
+            <a href="#">about us</a>
+            <a href="#">contact</a>
+        </div>
+        <div class="download">
+            <a href="#"><img src="/image/down.svg" alt=""></a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="fast">
+        <img src="/image/fast.svg" alt="">
+        </div>
+        <h2>cheap data & bill</h2>
+        <h3>payment hub</h3>
+        <div class="billz">
+            <div class="class">why you should use billz:</div>
+            <div class="class1"><i class="ri-verified-badge-fill"></i>it's cheap:1GB Data as low as #170.</div>
+            <div class="class2"><i class="ri-verified-badge-fill"></i>you get instant commission on transactions such as Airtime,DSTV,GOTV,Electricity Token,WAEC PINS etc.</div>
+        </div>
+        <div class="button">
+            <a href="#"><img src="/image/google.svg" alt=""></a>
+            <a href="#"><img src="/image/app.svg" alt=""></a>
+        </div>
+        </div>
+        <div class="sec">
+            <img src="/image/phone.svg" alt="">
+        </div>
+    </div>
+    <div class="second">
+        <div class="image-section">
+            <div class="image">
+               <div class="we"><img src="/image/next.svg" alt=""></div>
+               <div class="net"><img src="/image/network.svg" alt=""></div>
+               <button>service</button>
+               <div class="unblock"><img src="/image/unblock.svg" alt=""></div>
+               <div class="person"><img src="/image/new.svg" alt=""></div>
+               <button>features</button>
+               <div class="free"><img src="/image/free.svg" alt=""></div>
+               <div class="per"><img src="/image/person.svg" alt=""></div>
+            </div>
+        </div>
+    </div>
+    <div class="third">
+        <h2>get the app now !</h2>
+        <h6>download the Billz app and experience the VTU and bill payment revolution</h6>
+        <div class="button">
+            <a href="#"><img src="/image/google.svg" alt=""></a>
+            <a href="#"><img src="/image/app.svg" alt=""></a>
+        </div>
+    </div>
+    <div class="forth">
+        <img src="/image/us.svg" alt="">
+        <img src="/image/mode.svg" alt="">
+    </div>
+    <div class="fifth">
+        <div class="asked">
+            <button>FAQ</button>
+            <h2>frequently asked questions</h2>
+            <h5>have a question about our service? our FAQs section has got you covered with helpful information on all of our offerings.</h5>
+        </div>
+        <div class="offer">
+            <div class="you">do you offer discounts plans?</div>
+            <h4>our services are heavily discounted and we also pay you cashback for using our services. Amount to be earn per transaction is visible on the order page.</h4>
+            <div class="yous">what are services you offer?</div>
+            <div class="yous">how long does it take to get value after payment?</div>
+            <div class="yous">is my account secure?</div>
+            <div class="yous">how to get started</div>
+        </div>
+    </div>
+    <div class="sixth">
+        <div class="con">
+        <button>contact</button>
+        </div>
+        <div class="last">
+        <img src="/image/last.svg" alt="">
+        </div>
+        </div>
+        <div class="date">
+        <div class="data">
+        <div class="cheap">
+            <p class="php">Billz.</p>
+            <h4>cheap data & bill payment hub with billz app. you can conviniently make payment for almost your day to day bills </h4>
+            <div class="links">
+            <a href="#">service</a>
+            <a href="#">how it works</a>
+            <a href="#">features</a>
+            <a href="#">about us</a>
+            <a href="#">contact</a>
+           </div>
+        </div>
+            <div class="link">
+                 <a href="#"><img src="/image/google.svg" alt=""></a>
+            <a href="#"><img src="/image/app.svg" alt=""></a>
+            </div>
+            
+        </div>
+        <div class="icon">
+            <div class="line">
+            <i class="ri-copyright-line"></i> 2026 Billz. All rights reserved.
+            </div>
+            <div class="logo">
+                <img src="/image/icon/facebook.svg" alt="">
+                <img src="/image/icon/twitter.svg" alt="">
+                <img src="/image/icon/instagram.svg" alt="">
+                <img src="/image/icon/git.svg" alt="">
+                <img src="/image/icon/linked.svg" alt="">
+            </div>
+        </div>
+        </div>
+</body>
+</html>
